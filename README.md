@@ -1,27 +1,39 @@
 # Hi, I'm Soubhik Chakraborty 👋
 
-**Lead Data Engineer** at Hygienic Research Institute (HRIPL: Streax, Vasmol, Florozone) · Mumbai, India
-I design **Microsoft Fabric** data platforms, build **SAP HANA / OData** pipelines, ship **Power BI** models Finance reconciles against SAP, and build **Django** web apps the business runs on. I also run IT vendor delivery.
+**Lead Data Engineer · Mumbai, India**
 
-🌐 **Portfolio:** [soubhikchakraborty.vercel.app](https://soubhikchakraborty.vercel.app) · 💼 **LinkedIn:** [soubhikchakraborty76](https://www.linkedin.com/in/soubhikchakraborty76) · 📫 soubhikchakraborty76@gmail.com
+I build data platforms, analytics and internal applications that connect business systems to decisions. At Hygienic Research Institute (HRIPL: Streax, Vasmol, Florozone), I work across Microsoft Fabric, SAP HANA / OData, Power BI and Django, and manage IT vendor delivery.
 
----
+[Portfolio](https://soubhikchakraborty.vercel.app) · [Case studies](https://soubhikchakraborty.vercel.app/work/) · [LinkedIn](https://www.linkedin.com/in/soubhikchakraborty76) · [Email](mailto:soubhikchakraborty76@gmail.com)
 
-### What I build
-- **Data platforms:** Microsoft Fabric Lakehouse + Warehouse with metadata-driven pipelines, integrating SAP S/4HANA, a 21-interface Bizom DMS feed, DarwinBox and Quess
-- **SAP data engineering:** OData and HANA ODBC extraction (ACDOCA, EKKO/EKPO, MATDOC, FAGLL03) into Fabric with row-count reconciliation
-- **Analytics:** Power BI semantic models (DAX, TMDL/PBIP), sales and finance reporting for FMCG and D2C
-- **Web apps:** Django + DRF internal tools (ITSM with Microsoft Graph email-to-ticket, Teams meeting-room booking with Azure AD SSO, IT asset & budget tracking)
-- **Governance:** Microsoft Purview on Fabric, BI governance standards, vendor management
+## What I build
 
-📂 [Case studies](https://soubhikchakraborty.vercel.app/work/) · 🤝 [Consulting for FMCG & D2C teams](https://soubhikchakraborty.vercel.app/consulting/)
+**Data platforms** — Metadata-driven Fabric Lakehouse and Warehouse pipelines integrating SAP S/4HANA, a 21-interface Bizom DMS feed, DarwinBox and Quess.
 
-### Stack
-`Microsoft Fabric` `SAP HANA` `SAP OData` `Power BI` `DAX` `Python` `Pandas` `SQL` `T-SQL` `Django` `Django REST Framework` `Celery` `Microsoft Graph API` `Azure` `Microsoft Purview` `AWS Redshift` `AWS Glue`
+**SAP data engineering** — OData and HANA ODBC extraction into Fabric, with row-count reconciliation across ACDOCA, EKKO/EKPO, MATDOC and FAGLL03.
 
-### Experience
-- **Lead Data Engineer**, Hygienic Research Institute (HRIPL), 2025 to present
-- **Senior Data Analyst**, SUGAR Cosmetics, 2023 to 2025
-- **Programmer Analyst**, Cognizant, 2022 to 2023
+**Analytics** — Power BI semantic models and sales and finance reporting for FMCG and D2C, including Finance models reconciled against SAP (DAX, TMDL/PBIP).
 
-Most of my work is internal company systems, so the code isn't public. Happy to walk through any of it: [get in touch](https://soubhikchakraborty.vercel.app/#contact).
+**Business apps** — Django and DRF tools for ITSM with Microsoft Graph email-to-ticket, Teams room booking with Azure AD SSO, and IT asset and budget tracking.
+
+**Governance and delivery** — Microsoft Purview on Fabric, BI governance standards and vendor management.
+
+## Tools and technologies
+
+**Data and analytics:** Microsoft Fabric, SAP HANA, SAP OData, Power BI, DAX, Python, Pandas, SQL, T-SQL
+
+**Apps and integration:** Django, Django REST Framework, Celery, Microsoft Graph API, Azure
+
+**Governance and cloud:** Microsoft Purview, AWS Redshift, AWS Glue
+
+## Experience
+
+**Lead Data Engineer**, Hygienic Research Institute (HRIPL) · 2025–present
+
+**Senior Data Analyst**, SUGAR Cosmetics · 2023–2025
+
+**Programmer Analyst**, Cognizant · 2022–2023
+
+Most of my work is in internal company systems, so the code isn't public. I'm happy to walk through it: [get in touch](https://soubhikchakraborty.vercel.app/#contact).
+
+[Consulting for FMCG & D2C teams](https://soubhikchakraborty.vercel.app/consulting/)
